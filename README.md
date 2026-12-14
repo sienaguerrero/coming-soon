@@ -41,6 +41,8 @@ gh variable set COMING_SOON --body false -R sienaguerrero/<repo> && gh workflow 
 python3 render.py --out _preview && python3 -m http.server 4223 --directory _preview
 ```
 
+Both commands work offline. After changing `render.py` or `page/`, run `render.py` again and refresh.
+
 ## Releasing
 
 Consumers pin `@v1`. After a change lands on `main`, move the tag:
